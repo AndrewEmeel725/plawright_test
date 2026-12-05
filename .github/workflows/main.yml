@@ -18,7 +18,7 @@ jobs:
     - name: Install Playwright Browsers
       run: npx playwright install chromium --with-deps
     - name: Run Playwright tests
-      run: npm run test
+      run: npm run script:to:run
     - name: Generate Allure report
       if: always()
       run: npm run generate:reports
